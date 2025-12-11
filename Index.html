@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Handbag Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar bg-white shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/Screenshot (653).png" alt="delivery" width="70" height="54">
+            </a>
+            <ul class="nav justify-content-center">
+                <li class="nav-item">
+                    <a class="home nav-link active fw-bold text-white aria-current page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold" href="#">Shopnow</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold" href="#">Categories</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active text-dark fw-bold" href="#">Blogs</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold" href="#">Contact us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-dark fw-bold" href="#">About us</a>
+                </li>
+            </ul>
+            <ul class="nav justify-content-end">
+                <button class="register-btn" onclick="openLogin()">Register Free</button>
+
+                <!-- Login Popup -->
+                <div id="loginOverlay" class="overlay">
+                    <div class="popup">
+                        <button class="close-btn" onclick="closeLogin()">X</button>
+
+                        <h2>Register Free!</h2>
+
+                        <input type="email" id="email" placeholder="Enter your e-mail">
+                        <input type="password" id="password" placeholder="Password">
+
+                        <button class="register-btn" onclick="loginUser()">Login</button>
+                    </div>
+                </div>
+
+                <!-- Success Popup -->
+                <div id="successOverlay" class="overlay">
+                    <div class="success-box">
+                        <div class="success-circle">✔</div>
+                        <h2>Login Successfully</h2>
+                    </div>
+                </div>
+            </ul>
+        </div>
+        <div class="container d-flex justify-content-center">
+            <button type="button" class="search nav-link active d-flex justify-content-between text-white p-2 rounded-3"
+                style="width:20%">
+                <p>Search Products</p>
+                <i class='bx  bxs-search pt-2' style='color:#ffffff'></i>
+            </button>
+        </div>
+    </nav>
+    <section id="Home">
+        <div class="container">
+            <div class="d-flex flex-wrap mt-4">
+                <div class="search p-5" style="width:50%">
+                    <h2 class="text text-white text-center">Superfast Delivery<br>Super Easy Life.</h2>
+                    <p class="text-center">Your trusted online grocery store for quick, easy, and
+                        reliable<br>Shopping-freshness delivered within hours.</p>
+                    <div class="d-flex justify-content-between">
+                        <div>
+                            <button type="submit" class="plus p-3 rounded-3 shadow border border-0">Order Now</button>
+                        </div>
+                        <div class="bg-transparent ps-2">
+                            <img src="images/Screenshot (658).png" class="img-fluid" style="height:50px" alt="">
+                        </div>
+                        <div class="ps-2">
+                            <p class="fw-bold">4.9K Ratings+</p>
+                            <p>Trusted by 50k customers</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <img src="images/Screenshot (659).png" class="img-fluid" style="height:330px" alt="">
+                </div>
+            </div>
+            <h3 class="color fw-bold pt-4 text-center">Everything You Need in a Delivery Partner</h3>
+            <p class="text-center">Order in seconds, delivered in minutes your daily needs,<br>solved instantly</p>
+            <div class="d-flex justify-content-between flex-wrap mt-4">
+                <div class="text-center shadow p-3 rounded-3">
+                    <img src="images/Screenshot (660).png" class="img-fluid rounded-4 shadow" style="height:60px"
+                        alt="Browse">
+                    <h5 class="fw-bold pt-2">Browse Your Essentials</h5>
+                    <p>Explore groceries, snacks, fruits,<br> veggies, and daily needs-all<br>organized for quick
+                        access.</p>
+                </div>
+                <div class="text-center shadow p-3 rounded-3">
+                    <img src="images/Screenshot (661).png" class="img-fluid rounded-4 shadow" style="height:60px"
+                        alt="Browse">
+                    <h5 class="fw-bold pt-2">Add to Cart Instantly</h5>
+                    <p>Select itms with one tap and<br>review your cart anytime.</p>
+                </div>
+                <div class="text-center shadow p-3 rounded-3">
+                    <img src="images/Screenshot (662).png" class="img-fluid rounded-4 shadow" style="height:60px"
+                        alt="Browse">
+                    <h5 class="fw-bold pt-2">Secure & Fast payment</h5>
+                    <p>pay with UPI, Wallet, Card, or<br>choose Cash on Delivery.</p>
+                </div>
+            </div>
+            <h3 class="popular mt-4 text-center">Popular Categories</h3>
+            <div class="scroll-container mt-4">
+                <div class="item">
+                    <img src="images/Screenshot (665).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Gift Combo</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (671).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Fruits & vegetables</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (663).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Dairy & Breakfast</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (710).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Electronics & Accessories</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (668).png" class="img-fluid shadow" alt="" alt="">
+                    <h6 class="text">Groceries & Staples</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (669).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Snacks & Munchies</h6>
+                </div>
+                <div class="item">
+                    <img src="images/Screenshot (676).png" class="img-fluid shadow" alt="">
+                    <h6 class="text">Ink Pen Blue</h6>
+                </div>
+            </div>
+            <h4 class="popular text-center mt-4">Trending Products Today</h4>
+            <div class="d-flex justify-content-evenly mt-4">
+                <div class="box position-relative shadow p-5 text-center">
+                    <p class="text-start border border-white"><i class='bx  bxs-heart' style='color:#29e910'></i> </p>
+                    <img src="images/Screenshot (666).png" class="img-fluid " style="height:100px" alt="pen">
+                    <div class="d-flex justify-content-evenly text-center pt-4">
+                        <h6>Price : $ 29</h6>
+                        <p class="cart"><i class='bx  bx-cart' style='color:#ffffff'></i> </p>
+                    </div>
+                    <p class="fw-bold text-center">25% Big offer Coming Soon</p>
+                    <p class="ink text-center">INK BLUE PEN</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <button class="btn text-white text-center p-2 rounded-4 shadow">Shop now</button>
+                    </div>
+                </div>
+                <div class="box position-relative shadow p-5 text-center">
+                    <p class="text-start border border-white"><i class='bx  bxs-heart' style='color:#29e910'></i> </p>
+                    <img src="images/Screenshot (670).png" class="img-fluid " style="height:100px" alt="pen">
+                    <div class="d-flex justify-content-evenly text-center pt-4">
+                        <h6>Price : $ 29</h6>
+                        <p class="cart"><i class='bx  bx-cart' style='color:#ffffff'></i> </p>
+                    </div>
+                    <p class="fw-bold text-center">25% Big offer Coming Soon</p>
+                    <p class="ink text-center">Airpod Bands</p>
+                    <div class="position-absolute top-100 start-50 translate-middle">
+                        <button class="btn text-white text-center p-2 rounded-4 shadow">Shop now</button>
+                    </div>
+                </div>
+            </div>
+            <h4 class="popular text-center mt-4 fw-bold">Our Customer Reviews</h4>
+            <p class="text-center">Loved by Millions of Users</p>
+            <div class="mx-auto" style="width:50%">
+                <h6 class="customer fw-bold text-center p-2 shadow">Don,t just take our word for it. Here,s What our
+                    users have<br>to say about Delivery partner.</h6>
+            </div>
+            <div class="d-flex justify-content-evenly mt-5">
+                <div class="review shadow text-center p-2 ms-2">
+                    <img src="images/Screenshot (683).png" class="img-fluid rounded-circle bg-transparent"
+                        style="height:70px" alt="">
+                    <h6 class="fw-bold">Andreya</h6>
+                    <p><i class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> <i class='bx  bxs-star' style='color:#cedc22'></i> <i
+                            class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> </p>
+                    <p class="fs-5 text-start">Superfast delivery, totally<br>impressed!</p>
+                    <p class="popular text-start">I received my order in just 12 minutes. The<br> items were fresh and
+                        well-packed. This has<br> become my go-to appfor daily essentials</p>
+                </div>
+                <div class="review shadow text-center p-2 ms-2">
+                    <img src="images/Screenshot (684).png" class="img-fluid rounded-circle bg-transparent"
+                        style="height:70px" alt="">
+                    <h6 class="fw-bold">Liyanas</h6>
+                    <p><i class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> <i class='bx  bxs-star' style='color:#cedc22'></i> <i
+                            class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> </p>
+                    <p class="fs-5 text-start">Affordable prices and good<br>offers.</p>
+                    <p class="popular text-start">There are always great discounts and <br>combo pack. Helps me save
+                        money every week.</p>
+                </div>
+                <div class="review shadow text-center p-2 ms-2">
+                    <img src="images/Screenshot (685).png" class="img-fluid rounded-circle bg-transparent"
+                        style="height:70px" alt="">
+                    <h6 class="fw-bold">John das</h6>
+                    <p><i class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> <i class='bx  bxs-star' style='color:#cedc22'></i> <i
+                            class='bx  bxs-star' style='color:#cedc22'></i> <i class='bx  bxs-star'
+                            style='color:#cedc22'></i> </p>
+                    <p class="fs-5 text-start">Great product quality every<br>time.</p>
+                    <p class="popular text-start">All items were fresh and exactly as shown. I love <br>the consistency
+                        in quality, especially <br>fruits and vegetables.</p>
+                </div>
+            </div>
+            <h4 class="popular text-center fw-bold mt-4">FAQ Question & Answers</h4>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>1. How do I place an order on the website?</span>
+                        <div class="icon">&#x25BC;</div>
+                    </div>
+                    <div class="faq-answer">
+                        You can browse the categories, select your products, add them to your cart,
+                        and proceed to checkout. Choose your delivery address and complete payment
+                        to place the order.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>2.Do I need an account to place an order?</span>
+                        <div class="icon">&#x25BC;</div>
+                    </div>
+                    <div class="faq-answer">
+                        yes, you need to create an account or log in. This helps us save your address, track your
+                        orders, and
+                        provide a better shopping experience.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>3. How do II find products quickly?</span>
+                        <div class="icon">&#x25BC;</div>
+                    </div>
+                    <div class="faq-answer">
+                        Use the search bar or browse through categories like groceries, snacks, personal care, home
+                        essentials, fruits
+                        & vegetables, etc.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>4.Are all products available for instant delivery?</span>
+                        <div class="icon">&#x25BC;</div>
+                    </div>
+                    <div class="faq-answer">
+                        Most products are available for fast delivery.product availability may vary based on your
+                        location.
+                    </div>
+                </div>
+            </div>
+            <div class="footer container mt-4 bg-dark">
+                <div class="d-flex justify-content-evenly flex-wrap p-3">
+                    <div>
+                        <img src="images/Screenshot (653).png" class="part img-fluid" style="height:70px" alt="">
+                        <p class="ink text-center pt-2">Delivery Partner</p>
+                    </div>
+                    <div class="text-white">
+                        <h5 class="fw-bold">Home</h5>
+                        <p>Shopnow</p>
+                        <p>Categories</p>
+                        <p>Contact</p>
+                        <p>About us</p>
+                    </div>
+                    <div class="text-white">
+                        <h5 class="fw-bold">Services</h5>
+                        <p>Customer service</p>
+                        <p>My account</p>
+                        <p>Return</p>
+                        <p>FAQ</p>
+                    </div>
+                    <div class="text-white">
+                        <h5 class="fw-bold">Customer Support</h5>
+                        <p>support@Deliverypartner.in</p>
+                        <p>+91 1800-202-2020</p>
+                        <p>Ecom delivery Technologies pvt.Ltd</p>
+                        <p>#45,Tech park, Bengaluru, India <span><i class='bx  bxs-location'
+                                    style='color:#db7f21'></i></span></p>
+                    </div>
+                    <div class="text-white">
+                        <h5 class="fw-bold text-center">Follow Us</h5>
+                        <div class="d-flex justify-content-between flex-wrap">
+                            <div>
+                                <img src="images/Screenshot (703).png" class="img-fuid bg-transparent" style="height:30px"
+                                    alt="facebook">
+                            </div>
+                            <div>
+                                <img src="images/Screenshot (704).png" class="img-fluid bg-transparent" style="height:30px"
+                                    alt="insta">
+                            </div>
+                            <div>
+                                <img src="images/Screenshot (705).png" class="img-fluid bg-transparent" style="height:30px"
+                                    alt="whatsapp">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="text-white">
+                <h5 class="fw-bold text-white text-center pt-2">&copy 2025 ECOM DELIVERY PARTNER. ALL RIGHTS RESERVED</h5>
+            </div>
+    </section>
+    <script src="./blinkit.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

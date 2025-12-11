@@ -1,0 +1,49 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.ink {
+    color: #4CAF50;
+}
+
+.home {
+    background-color: #3BE041 !important;
+    border-radius: 0 20px 0 0;
+}
+
+.part {
+    border-radius: 0 30px 0 30px;
+}
+
+.search {
+    background-color: #4CAF50 !important;
+}
+.pay{
+    background-color: #4CAF50 !important;
+    border-radius:20px 20px 0 0;
+}
+.google{
+    border-radius:0 20px 0 20px;
+    transition:transform 0.3s ease;
+}
+.google:hover{
+    background-color: #4CAF50 !important;
+    color:white;
+}
+.goo{
+    border-radius:0 20px 0 20px;
+    transition:transform 0.3s ease;
+}
+.goo:hover{
+    background-color:#F29B03 !important;
+    color:white;
+}
+.check{
+    border:1px solid #4CAF50;
+    border-radius: 0 20px 0 20px;
+}
+.btn{
+    background-color: #4CAF50 !important;
+}

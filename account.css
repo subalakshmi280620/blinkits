@@ -1,0 +1,164 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+.ink {
+    color: #4CAF50;
+}
+
+.home {
+    background-color: #3BE041 !important;
+    border-radius: 0 20px 0 0;
+}
+
+.part {
+    border-radius: 0 30px 0 30px;
+}
+
+.search {
+    background-color: #4CAF50 !important;
+}
+.text{
+    text-shadow:3px 3px 3px rgba(0,0,0,0.1);
+}
+.searches{
+    background-color: #4CAF50;
+    border-radius: 0 20px 0 0;
+}
+.information{
+    background-color: rgb(247, 243, 243);
+    border-radius: 0 15px 0 0;
+}
+@media (max-width: 992px) {
+
+    /* Navigation */
+    nav .container {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    nav .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .icons {
+        gap: 15px;
+    }
+
+    .notification-box {
+        right: 10px;
+        width: 260px;
+    }
+
+    /* Text sections */
+    .text, p, h4, h5 {
+        text-align: center;
+    }
+
+    /* Columns stack */
+    .d-flex {
+        flex-wrap: wrap;
+        justify-content: center !important;
+    }
+}
+
+
+/* --------------------------
+   Mobile Devices (max-width 768)
+--------------------------- */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    nav .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar-brand {
+        margin-bottom: 10px;
+    }
+
+    .icons {
+        margin-left: 0;
+    }
+
+    /* Notification dropdown center */
+    .notification-box {
+        right: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 90%;
+    }
+
+    /* Search Button */
+    .search {
+        width: 80% !important;
+        margin: auto;
+        display: block;
+    }
+
+    .information {
+        padding: 10px;
+        text-align: center;
+    }
+
+    /* Team / About Section */
+    .team-member, .about-img {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .about-img img {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer .d-flex {
+        flex-direction: column !important;
+        text-align: center;
+        gap: 15px;
+    }
+}
+
+
+/* --------------------------
+   Small Phones (max-width 576)
+--------------------------- */
+@media (max-width: 576px) {
+
+    /* Sections */
+    section {
+        padding: 10px;
+    }
+
+    /* Notification Icon */
+    .notification i {
+        font-size: 30px;
+    }
+
+    /* Dropdown Full width */
+    .notification-box {
+        width: 95%;
+        top: 60px;
+    }
+
+    /* Footer Icons center */
+    .footer img {
+        margin: auto;
+    }
+
+    /* Images */
+    .about-img img,
+    .team-member img {
+        border-radius: 10px;
+        width: 100%;
+    }
+
+    h4, h5, h6 {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,392 @@
+  body {
+      font-family: Arial;
+      margin: 0;
+      padding: 0;
+  }
+
+  /* Button */
+  .register-btn {
+      background: #26b341;
+      padding: 10px 20px;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      margin: 20px;
+      font-size: 16px;
+  }
+
+  /* Popup Overlay */
+  .overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      justify-content: center;
+      align-items: center;
+  }
+
+  /* Login Popup */
+  .popup {
+      background: white;
+      width: 350px;
+      padding: 20px;
+      border-radius: 10px;
+      position: relative;
+  }
+
+  .popup input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+  }
+
+  .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: transparent;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+  }
+
+  /* Success Popup */
+  .success-box {
+      background: white;
+      width: 350px;
+      padding: 30px;
+      border-radius: 10px;
+      text-align: center;
+  }
+
+  .success-circle {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #4CAF50 !important;
+      color: white;
+      font-size: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0 auto 15px;
+  }
+
+  .home {
+      background-color: #3BE041 !important;
+      border-radius: 0 20px 0 0;
+  }
+
+  .search {
+      background-color: #4CAF50 !important;
+  }
+
+  .plus {
+      background-color: #F29B03 !important;
+  }
+
+  .text {
+      text-shadow: 3px 3px 3px rgba(0, 0, 0, 0.1);
+  }
+
+  .color {
+      color: #4CAF50 !important;
+  }
+
+  .scroll-container {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      gap: 20px;
+      padding: 20px;
+      scroll-behavior: smooth;
+  }
+
+  /* Hide scrollbar */
+  .scroll-container::-webkit-scrollbar {
+      display: none;
+  }
+
+  /* Category item */
+  .item {
+      flex: 0 0 auto;
+      width: 220px;
+      scroll-snap-align: center;
+      text-align: center;
+  }
+
+  .item img {
+      width: 140px;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 20px;
+  }
+
+  .item h6 {
+      margin-top: 10px;
+      font-weight: 600;
+  }
+
+  .popular {
+      color: #F29B03;
+  }
+
+  .cart {
+      background-color: #F29B03;
+  }
+
+  .ink {
+      color: #4CAF50;
+  }
+
+  .btn {
+      background-color: #4CAF50 !important;
+  }
+
+  .box {
+      border-radius: 18px 18px 0 0;
+  }
+
+  .customer {
+      border-radius: 0 0 20px 20px;
+      background-color: #f8f6f6;
+  }
+
+  .review {
+      border-radius: 20px 20px 0 0;
+      background-color: #f8f6f6;
+  }
+
+  .faq-title {
+      text-align: center;
+      color: #f5a623;
+      font-size: 32px;
+      margin-bottom: 40px;
+  }
+
+  .faq-container {
+      width: 80%;
+      margin: auto;
+  }
+
+  .faq-item {
+      background: white;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      padding: 15px 20px;
+      box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+      transition: 0.3s;
+  }
+
+  .faq-item.active {
+      background: #38b000;
+      color: white;
+  }
+
+  .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+  }
+
+  .icon {
+      font-size: 22px;
+      transition: transform 0.3s;
+  }
+
+  .faq-item.active .icon {
+      transform: rotate(180deg);
+  }
+
+  .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease;
+      margin-top: 10px;
+      font-size: 16px;
+  }
+
+  .part {
+      border-radius: 0 30px 0 30px;
+  }
+
+  .card {
+      width: 350px;
+      background: #fff;
+      padding: 25px;
+      border-radius: 25px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      text-align: center;
+  }
+
+  .product-img {
+      width: 230px;
+      height: 200px;
+      object-fit: contain;
+  }
+
+  .price {
+      font-size: 22px;
+      margin-top: 15px;
+  }
+
+  .offer {
+      color: #444;
+      margin: 5px 0;
+  }
+
+  .name {
+      font-weight: bold;
+      color: green;
+      margin-bottom: 15px;
+  }
+
+  .shop-btn {
+      background: #39b44a;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 12px;
+      border: none;
+      font-size: 18px;
+      cursor: pointer;
+  }
+@media (max-width: 768px) {
+
+  .register-btn {
+      font-size: 14px;
+      padding: 8px 16px;
+  }
+
+  .popup, .success-box {
+      width: 300px;
+      padding: 20px;
+  }
+
+  .product-img {
+      width: 180px;
+      height: 150px;
+  }
+
+  .card {
+      width: 300px;
+      padding: 20px;
+  }
+
+  .scroll-container {
+      gap: 15px;
+      padding: 15px;
+  }
+
+  .item {
+      width: 180px;
+  }
+
+  .item img {
+      width: 130px;
+      height: 130px;
+  }
+
+  .faq-container {
+      width: 90%;
+  }
+
+  .faq-question {
+      font-size: 16px;
+  }
+
+  .faq-answer {
+      font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+
+  body {
+      padding: 0 10px;
+  }
+
+  .register-btn {
+      width: 100%;
+      margin: 15px 0;
+      font-size: 14px;
+  }
+
+  .popup, .success-box {
+      width: 260px;
+      padding: 18px;
+  }
+
+  .popup input {
+      padding: 8px;
+      font-size: 14px;
+  }
+
+  .success-circle {
+      width: 70px;
+      height: 70px;
+      font-size: 32px;
+  }
+
+  .card {
+      width: 260px;
+      padding: 18px;
+      border-radius: 20px;
+  }
+
+  .product-img {
+      width: 150px;
+      height: 130px;
+  }
+
+  .price {
+      font-size: 18px;
+  }
+
+  .shop-btn {
+      width: 100%;
+      font-size: 16px;
+      padding: 10px;
+  }
+
+  .scroll-container {
+      gap: 12px;
+      padding: 12px;
+  }
+
+  .item {
+      width: 150px;
+  }
+
+  .item img {
+      width: 110px;
+      height: 110px;
+  }
+
+  .faq-title {
+      font-size: 26px;
+  }
+
+  .faq-container {
+      width: 100%;
+  }
+
+  .faq-item {
+      padding: 12px 15px;
+  }
+
+  .faq-question {
+      font-size: 15px;
+  }
+
+  .faq-answer {
+      font-size: 14px;
+  }
+}
